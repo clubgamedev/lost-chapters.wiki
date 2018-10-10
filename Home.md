@@ -1,4 +1,4 @@
-# :octopus: Lost Chapters :book: 
+# Lost Chapters :octopus: 
 
 *Lost Chapters* est *(ou deviendra)* un jeu vidéo amateur développé par quelques passionés du jeu-vidéo en quête d'apprentissages et de découvertes.
 
