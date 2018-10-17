@@ -19,3 +19,6 @@ Les inspirations graphiques sont très diverses, et en voici en vrac :
 * https://playdead.com/games/limbo/
 * https://en.wikipedia.org/wiki/Call_of_Cthulhu_(role-playing_game)
 * https://www.chaosium.com/call-of-cthulhu-rpg/
+* http://amnesiagame.com/#main
+* https://fr.wikipedia.org/wiki/Bloodborne
+* https://fr.wikipedia.org/wiki/Dark_Souls
